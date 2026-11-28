@@ -1,0 +1,10 @@
+{
+  "name": "wechat-ai-bot-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "用任意兼容 OpenAI 的大模型自动回复微信和企业微信消息，基于 WeChatAPI Labs 回调。",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node bot.js", "test": "node --test" },
+  "license": "MIT"
+}
